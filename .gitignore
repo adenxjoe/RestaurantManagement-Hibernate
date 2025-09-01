@@ -11,6 +11,16 @@ target/
 *.iws
 *.iml
 *.ipr
+# IntelliJ project files
+.idea/
+*.iml
+
+# Maven target folder
+target/
+
+# Logs
+*.log
+
 
 ### Eclipse ###
 .apt_generated
